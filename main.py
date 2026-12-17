@@ -2,6 +2,9 @@
 """Worst advice followed: winging the presentation into the wrong quarter."""
 # The cost is concrete and instant: last quarter's numbers, this client.
 # One line, well under the cap, no setup wasted before the confession.
+# Winging it sounds brave right up until the slides betray you.
+# Last quarter's numbers in this quarter's meeting is instant dread.
+# Every reader has presented the wrong deck at least once in spirit.
 import os
 from pathlib import Path
 TEXT = (
